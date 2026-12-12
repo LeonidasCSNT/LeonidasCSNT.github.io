@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leônidas Coutinho, desenvolvimento de software</title>
+  <meta name="description" content="Portfólio de Leônidas Coutinho: formação em Análise e Desenvolvimento de Sistemas, interesse em Engenharia de Software, projetos com HTML, CSS, JavaScript e Python.">
+  <meta name="theme-color" content="#10332b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Leônidas Coutinho, desenvolvimento de software">
+  <meta property="og:description" content="Análise e Desenvolvimento de Sistemas, com interesse em Engenharia de Software. HTML, CSS, JavaScript e Python.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/dados.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <nav class="nav largura" aria-label="Principal">
+      <a href="#stack">Stack</a>
+      <a href="#formacao">Formação</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato" data-link-contato hidden>Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <div class="abertura">
+      <div class="abertura-grade largura">
+        <section class="intro" aria-labelledby="nome">
+          <h1 id="nome">Leônidas Coutinho</h1>
+          <p class="intro-texto">Formação em Análise e Desenvolvimento de Sistemas e interesse em Engenharia de Software. Gosto de entender o problema antes de escrever a primeira linha de código.</p>
+          <a class="botao" href="#projetos">Ver projetos</a>
+        </section>
+
+        <section class="stack" id="stack" aria-labelledby="titulo-stack">
+          <div class="camadas">
+            <h2 id="titulo-stack">Stack</h2>
+            <p>Desligue uma camada e veja o que falta na conta.</p>
+            <ul>
+              <li><label><input type="checkbox" data-camada="html" checked> <span><b>HTML</b> dá estrutura</span></label></li>
+              <li><label><input type="checkbox" data-camada="css" checked> <span><b>CSS</b> dá forma</span></label></li>
+              <li><label><input type="checkbox" data-camada="js" checked> <span><b>JavaScript</b> responde aos cliques</span></label></li>
+              <li><label><input type="checkbox" data-camada="python" checked> <span><b>Python</b> prepara os dados</span></label></li>
+            </ul>
+          </div>
+
+          <div class="palco">
+            <div class="conta com-css" id="conta">
+              <h3>Conta da mesa</h3>
+              <table>
+                <tbody id="itens">
+                  <tr><th scope="row">Pizza grande</th><td>R$ 62,00</td></tr>
+                  <tr><th scope="row">Jarra de suco</th><td>R$ 24,00</td></tr>
+                  <tr><th scope="row">Pudim</th><td>R$ 14,00</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr><th scope="row">Total</th><td id="total">R$ 100,00</td></tr>
+                </tfoot>
+              </table>
+              <div class="pessoas">
+                <button type="button" id="menos" aria-label="Tirar uma pessoa">−</button>
+                <span id="pessoas">3 pessoas</span>
+                <button type="button" id="mais" aria-label="Adicionar uma pessoa">+</button>
+              </div>
+              <p class="resultado" id="resultado">1 paga R$ 33,34 e 2 pagam R$ 33,33</p>
+            </div>
+            <p class="estado" id="estado" role="status">Todas as camadas ligadas. Mude o número de pessoas.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="formacao" id="formacao" aria-labelledby="titulo-formacao">
+      <div class="largura">
+        <div class="cursos">
+          <article data-curso="analise">
+            <h2 id="titulo-formacao">Formação</h2>
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p class="curso-dados" hidden></p>
+            <p>Curso superior de tecnologia. Passei por análise de requisitos, front-end, back-end, banco de dados, aplicativos mobile, testes, gestão ágil de projetos e redes.</p>
+            <p class="exemplo">Na conta da mesa, é perguntar quem paga o centavo que sobra.</p>
+          </article>
+          <article>
+            <h2>Área de interesse</h2>
+            <h3>Engenharia de Software</h3>
+            <p>Construir a solução para durar: projetar a arquitetura, escrever o código, testar e manter.</p>
+            <p class="exemplo">Na conta da mesa, é garantir que a soma das partes dê exatamente o total.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projetos largura" id="projetos" aria-labelledby="titulo-projetos">
+      <h2 id="titulo-projetos">Projetos</h2>
+      <div id="lista-projetos"></div>
+      <noscript><p>A lista de projetos precisa de JavaScript para aparecer.</p></noscript>
+    </section>
+
+    <section class="contato" id="contato" aria-labelledby="titulo-contato" hidden>
+      <div class="largura">
+        <h2 id="titulo-contato">Contato</h2>
+        <ul id="lista-contatos"></ul>
+      </div>
+    </section>
+  </main>
+
+  <aside class="pendencias largura" id="pendencias" hidden>
+    <h2>Falta preencher</h2>
+    <p>Este aviso só aparece no seu computador, nunca no site publicado. Os dados ficam em <code>js/dados.js</code>.</p>
+    <ul></ul>
+  </aside>
+</body>
+</html>

@@ -1,0 +1,219 @@
+:root {
+  --pinho: #10332b;
+  --pinho-claro: #1d4a3f;
+  --salvia: #e1ece4;
+  --branco: #ffffff;
+  --gema: #ffcf4a;
+  --rosa: #f3b3ca;
+  --fonte: "Familjen Grotesk", "Segoe UI", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--salvia);
+  color: var(--pinho);
+  font: 400 1.125rem/1.55 var(--fonte);
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 600; }
+a { color: inherit; text-underline-offset: 0.2em; }
+[hidden] { display: none !important; }
+
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.largura {
+  width: min(100% - 2.5rem, 74rem);
+  margin-inline: auto;
+}
+
+.pular {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 1;
+  padding: 0.6rem 1rem;
+  background: var(--gema);
+  color: var(--pinho);
+}
+.pular:focus { top: 1rem; }
+
+/* Abertura */
+.topo, .abertura { background: var(--pinho); color: var(--salvia); }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+  padding-block: 1.25rem;
+}
+.nav a { padding-block: 0.35rem; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+
+.abertura-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+  padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3.5rem, 8vw, 7rem);
+}
+
+h1 {
+  font-size: clamp(3.25rem, 7.2vw, 6rem);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+.intro-texto { max-width: 34ch; margin-block: 1.75rem 2rem; font-size: 1.25rem; }
+
+.botao {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border-radius: 0.5rem;
+  background: var(--gema);
+  color: var(--pinho);
+  font-weight: 600;
+  text-decoration: none;
+}
+.botao:hover { background: var(--branco); }
+.botao:focus-visible { outline-color: var(--branco); }
+
+/* Stack */
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 2rem;
+  scroll-margin-top: 1.5rem;
+}
+.stack h2 { font-size: 1.75rem; }
+.camadas p { margin-block: 0.5rem 1.25rem; }
+.camadas label {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding-block: 0.6rem;
+  cursor: pointer;
+}
+.camadas input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  translate: 0 0.15rem;
+  accent-color: var(--gema);
+  cursor: pointer;
+}
+.camadas b { display: block; font-size: 1.25rem; line-height: 1.2; }
+.camadas label:has(input:not(:checked)) b { text-decoration: line-through; }
+
+/* Altura fixa: ligar e desligar camadas não empurra o resto da página. */
+.palco { display: flex; flex-direction: column; min-height: 31rem; }
+.estado { margin-top: auto; padding-top: 1rem; font-size: 1rem; line-height: 1.4; }
+
+/* Camada CSS desligada: volta para a aparência padrão do navegador. */
+.conta:not(.com-css) {
+  padding: 0.5rem;
+  background: #fff;
+  color: #000;
+  font: 1rem/normal "Times New Roman", serif;
+}
+.conta:not(.com-css) * { all: revert; }
+
+.conta.com-css {
+  padding: 1.75rem 1.5rem 1.5rem;
+  border-radius: 0.25rem;
+  background: var(--branco);
+  color: var(--pinho);
+  font-variant-numeric: tabular-nums;
+  rotate: 1.5deg;
+}
+.com-css h3 { margin-bottom: 1rem; font-size: 1.5rem; }
+.com-css table { width: 100%; border-collapse: collapse; }
+.com-css th { padding: 0.3rem 0; font-weight: 400; text-align: left; }
+.com-css td { padding: 0.3rem 0; text-align: right; white-space: nowrap; }
+.com-css tfoot :is(th, td) {
+  padding-top: 0.75rem;
+  border-top: 2px dashed var(--pinho);
+  font-weight: 700;
+}
+.com-css .pessoas {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block: 1.25rem;
+}
+.com-css button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid var(--pinho);
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font: 600 1.35rem/1 var(--fonte);
+  cursor: pointer;
+}
+.com-css button:hover { background: var(--pinho); color: var(--branco); }
+.com-css .resultado {
+  padding: 0.75rem 0.9rem;
+  background: var(--gema);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* Formação */
+.formacao { padding-block: clamp(4rem, 9vw, 7.5rem); background: var(--rosa); }
+.cursos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem clamp(2rem, 7vw, 6rem);
+}
+.cursos h2 { margin-bottom: 2rem; }
+.cursos h3 { margin-bottom: 0.9rem; font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.cursos p { max-width: 46ch; }
+.curso-dados { margin-bottom: 0.9rem; font-weight: 600; }
+.exemplo { margin-top: 1rem; font-weight: 600; }
+
+/* Projetos */
+.projetos { padding-block: clamp(4rem, 9vw, 7.5rem); }
+.projeto {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1rem clamp(2rem, 5vw, 5rem);
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 2px solid var(--pinho);
+}
+.projeto h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.projeto p { max-width: 60ch; }
+.tecnologias { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 1rem; font-weight: 600; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1rem; }
+
+/* Contato */
+.contato { padding-block: clamp(3.5rem, 7vw, 6rem); background: var(--pinho); color: var(--salvia); }
+.contato ul { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; margin-top: 1.5rem; font-size: 1.35rem; }
+.contato a { overflow-wrap: anywhere; }
+
+/* Aviso visto só na prévia local */
+.pendencias { margin-block: 0 3rem; padding: 1.5rem; border: 2px dashed var(--pinho); }
+.pendencias h2 { font-size: 1.5rem; }
+.pendencias ul { margin-top: 0.75rem; padding-left: 1.25rem; list-style: disc; }
+
+@media (max-width: 60rem) {
+  .abertura-grade { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 40rem) {
+  .stack, .cursos, .projeto { grid-template-columns: minmax(0, 1fr); }
+  .nav { column-gap: 1.25rem; }
+  .palco { min-height: 29rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
