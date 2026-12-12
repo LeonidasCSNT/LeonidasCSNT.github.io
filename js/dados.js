@@ -20,10 +20,10 @@ const DADOS = {
   projetos: [
     {
       nome: "iClima",
-      descricao: "Protótipo de aplicativo de clima para celular. O cadastro e o login guardam os dados no próprio aparelho. A tela de previsões tem o layout pronto e ainda não busca dados do tempo.",
+      descricao: "Aplicativo de clima que mostra o tempo de agora e a previsão de 7 dias, pelo nome da cidade ou pela localização do aparelho. Os dados vêm da API Open-Meteo. Quem cria uma conta de demonstração reencontra a última cidade que abriu.",
       tecnologias: ["Ionic", "Angular", "TypeScript"],
-      codigo: "",
-      site: ""
+      codigo: "https://github.com/LeonidasCSNT/iclima",
+      site: "https://leonidascsnt.github.io/iclima/"
     },
     {
       nome: "Site Telecall",
