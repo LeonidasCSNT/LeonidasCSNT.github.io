@@ -26,11 +26,18 @@ const DADOS = {
       site: "https://leonidascsnt.github.io/iclima/"
     },
     {
+      nome: "Cardápio Digital",
+      descricao: "Cardápio de um restaurante fictício que abre pelo QR Code da mesa. A pessoa busca, monta o pedido com total e mostra o resumo ao garçom. Outra página gera e imprime as placas das mesas, com um gerador de QR Code escrito sem bibliotecas.",
+      tecnologias: ["HTML", "CSS", "JavaScript"],
+      codigo: "https://github.com/LeonidasCSNT/cardapio-digital",
+      site: "https://leonidascsnt.github.io/cardapio-digital/?mesa=5"
+    },
+    {
       nome: "Site Telecall",
-      descricao: "Projeto da faculdade: site de uma empresa de telefonia, com páginas de serviços, login e uma tabela para gerenciar usuários. O cadastro confere os campos enquanto a pessoa digita.",
+      descricao: "Projeto da faculdade: site de uma empresa de telefonia, com páginas de serviços, login e uma tabela para gerenciar usuários. O cadastro confere os campos enquanto a pessoa digita. Uma conta de demonstração mostra tudo sem precisar se cadastrar.",
       tecnologias: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-      codigo: "",
-      site: ""
+      codigo: "https://github.com/LeonidasCSNT/site-telecall",
+      site: "https://leonidascsnt.github.io/site-telecall/"
     },
     {
       nome: "Este portfólio",
