@@ -33,6 +33,13 @@ const DADOS = {
       site: "https://leonidascsnt.github.io/cardapio-digital/?mesa=5"
     },
     {
+      nome: "Organizador de Gastos",
+      descricao: "Programa para Windows em que a pessoa anota os gastos por categoria e vê os gráficos por mês no navegador. Também lê planilhas do Excel e CSV. Os dados ficam só no computador de quem usa. O site mostra um relatório de exemplo.",
+      tecnologias: ["Python", "Tkinter", "HTML", "CSS"],
+      codigo: "https://github.com/LeonidasCSNT/organizador-gastos",
+      site: "https://leonidascsnt.github.io/organizador-gastos/"
+    },
+    {
       nome: "Site Telecall",
       descricao: "Projeto da faculdade: site de uma empresa de telefonia, com páginas de serviços, login e uma tabela para gerenciar usuários. O cadastro confere os campos enquanto a pessoa digita. Uma conta de demonstração mostra tudo sem precisar se cadastrar.",
       tecnologias: ["HTML", "CSS", "JavaScript", "Bootstrap"],
