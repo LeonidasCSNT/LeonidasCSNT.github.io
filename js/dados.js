@@ -40,6 +40,13 @@ const DADOS = {
       site: "https://leonidascsnt.github.io/organizador-gastos/"
     },
     {
+      nome: "Analisador de Faturas",
+      descricao: "Explica a fatura do cartão de crédito para quem não entende do assunto. A pessoa escolhe o PDF ou uma foto e vê os gastos por categoria, quanto do limite está preso em parcelas, quantas faltam e quanto do limite volta a cada mês. A fatura é lida no próprio aparelho e não é enviada a nenhum servidor.",
+      tecnologias: ["React", "TypeScript", "pdf.js", "Tesseract.js"],
+      codigo: "https://github.com/LeonidasCSNT/analisador-faturas",
+      site: "https://leonidascsnt.github.io/analisador-faturas/"
+    },
+    {
       nome: "Site Telecall",
       descricao: "Projeto da faculdade: site de uma empresa de telefonia, com páginas de serviços, login e uma tabela para gerenciar usuários. O cadastro confere os campos enquanto a pessoa digita. Uma conta de demonstração mostra tudo sem precisar se cadastrar.",
       tecnologias: ["HTML", "CSS", "JavaScript", "Bootstrap"],
